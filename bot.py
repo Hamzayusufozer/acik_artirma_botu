@@ -3,6 +3,7 @@ from discord.ext import commands, tasks
 from logic import DatabaseManager, hide_img
 from config import TOKEN, DATABASE
 import os
+import sqlite3
 
 intents = discord.Intents.default()
 intents.messages = True
